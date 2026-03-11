@@ -16,8 +16,9 @@ Here are some ideas to get you started:
 -->
 💻 **Software Product Manager @ HP**  
 🎓 **Computer Science & Business @ Oregon State University**  
-🚀 **Tech Fellow @ Harvard WECode**  
-🌎 Building technology that improves education, accessibility, and opportunity.
+🎀 **Tech Fellow @ Harvard WECode**  
+
+Building technology that improves education, accessibility, and opportunity.
 
 ---
 
